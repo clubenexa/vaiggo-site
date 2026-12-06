@@ -2,17 +2,26 @@
 <html lang="pt-BR"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Página não encontrada · Vaiggo</title><meta name="description" content="">
+<meta name="theme-color" content="#0B1F3A">
 <link rel="icon" href="/img/icone.svg" type="image/svg+xml">
-<meta property="og:title" content="Página não encontrada · Vaiggo"><meta property="og:description" content="">
+<meta property="og:title" content="Página não encontrada · Vaiggo"><meta property="og:description" content=""><meta property="og:image" content="https://vaiggo.com/img/03-ponto.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/estilo.css">
-</head><body>
-<header><div class="cx"><a href="/"><img src="/img/logo.svg" alt="Vaiggo"></a>
-<nav><a href="/suporte/">Suporte</a><a href="/privacidade/">Privacidade</a><a href="/termos/">Termos</a></nav></div></header>
+</head><body class="">
+<header class="barra"><div class="cx">
+<a href="/" class="marca"><img class="logo-clara" src="/img/logo.svg" alt="Vaiggo"><img class="logo-escura" src="/img/logo-branca.svg" alt=""></a>
+<nav><a href="/#recursos">O app</a><a href="/#criadores">Criadores</a><a href="/suporte/">Suporte</a><a class="nav-cta" href="/#lista">Quero o app</a></nav>
+</div></header>
 <section class="doc"><div class="cx"><h1>Página não encontrada</h1><p><a href="/">Voltar para o início</a></p></div></section>
 <footer><div class="cx">
-<span>© 2026 Vaiggo · uma marca de Barcelos Desenvolvimento Ltda · CNPJ 36.475.633/0001-01 · Engenheiro Coelho/SP</span>
-<span><a href="/suporte/">Suporte</a> · <a href="/privacidade/">Privacidade</a> · <a href="/termos/">Termos de uso</a> · <a href="mailto:contato@vaiggo.com">contato@vaiggo.com</a></span>
+<div><img src="/img/logo-branca.svg" alt="Vaiggo" class="rod-logo"><p>Viaje como quem já foi.</p></div>
+<div class="rod-links"><a href="/suporte/">Suporte</a><a href="/privacidade/">Privacidade</a><a href="/termos/">Termos de uso</a><a href="mailto:contato@vaiggo.com">contato@vaiggo.com</a></div>
+<p class="rod-legal">© 2026 Vaiggo · uma marca de Barcelos Desenvolvimento Ltda · CNPJ 36.475.633/0001-01 · Engenheiro Coelho/SP, Brasil</p>
 </div></footer>
+<script>
+const b=document.querySelector('.barra');const f=()=>b.classList.toggle('rolou',scrollY>24);f();addEventListener('scroll',f,{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visto');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.surge').forEach(el=>io.observe(el));
+</script>
 </body></html>
