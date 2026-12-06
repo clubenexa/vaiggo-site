@@ -18,7 +18,7 @@ p{text-wrap:pretty}
 /* barra */
 .barra{position:fixed;inset:0 0 auto;z-index:20;padding-top:env(safe-area-inset-top);transition:background .25s,box-shadow .25s}
 .barra .cx{display:flex;align-items:center;justify-content:space-between;height:68px}
-.marca img{height:30px;width:auto}
+.marca img{height:36px;width:auto}
 .logo-escura{display:none}
 body:not(.topo-escuro) .barra,.barra.rolou{background:rgba(255,255,255,.82);backdrop-filter:blur(18px) saturate(1.6);-webkit-backdrop-filter:blur(18px) saturate(1.6);box-shadow:0 1px 0 var(--linha)}
 .topo-escuro .barra:not(.rolou) .logo-clara{display:none}
@@ -131,7 +131,7 @@ details p{margin:0 0 20px;color:var(--suave);font-size:17px;max-width:62ch}
 /* rodapé */
 footer{background:#071629;color:rgba(255,255,255,.65);padding:56px 0 calc(40px + env(safe-area-inset-bottom));font-size:14px}
 footer .cx{display:grid;grid-template-columns:1fr auto;gap:28px 40px;align-items:start}
-.rod-logo{height:28px;width:auto;margin-bottom:10px}
+.rod-logo{height:34px;width:auto;margin-bottom:10px}
 footer p{margin:0}
 .rod-links{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:flex-end}
 footer a{color:rgba(255,255,255,.8);text-decoration:none}
